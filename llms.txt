@@ -1,0 +1,15 @@
+# BuyPakistan
+
+> BuyPakistan is an affiliate website for products available in Pakistan. It shares product picks and links to Pakistani online stores. It does not sell products or take payments. Some links are affiliate links and may earn a commission at no extra cost to the buyer.
+
+## Pages
+
+- [Home](https://buypakistan.github.io/): What the site is and how it works
+- [About](https://buypakistan.github.io/about.html): Who we are and how we choose products
+- [Affiliate Disclosure](https://buypakistan.github.io/affiliate-disclosure.html): How we earn money from links
+- [Privacy Policy](https://buypakistan.github.io/privacy-policy.html): How data and cookies are handled
+
+## Notes
+
+- Prices and stock change often. Always check the store's page before buying.
+- Contact: your-email@example.com
