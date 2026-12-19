@@ -5,9 +5,9 @@
 ## Pages
 
 - [Home](https://buypakistan.github.io/): What the site is and how it works
-- [About](https://buypakistan.github.io/about.html): Who we are and how we choose products
-- [Affiliate Disclosure](https://buypakistan.github.io/affiliate-disclosure.html): How we earn money from links
-- [Privacy Policy](https://buypakistan.github.io/privacy-policy.html): How data and cookies are handled
+- [About](https://buypakistan.github.io/about): Who we are and how we choose products
+- [Affiliate Disclosure](https://buypakistan.github.io/affiliate-disclosure): How we earn money from links
+- [Privacy Policy](https://buypakistan.github.io/privacy-policy): How data and cookies are handled
 
 ## Notes
 
