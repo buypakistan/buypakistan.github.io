@@ -9,6 +9,10 @@
 - [Affiliate Disclosure](https://buypakistan.github.io/affiliate-disclosure): How we earn money from links
 - [Privacy Policy](https://buypakistan.github.io/privacy-policy): How data and cookies are handled
 
+## Guides
+
+- [Hostinger vs Local Pakistani Web Hosting](https://buypakistan.github.io/hostinger-vs-local-pakistani-web-hosting): Comparison of Hostinger, WebSouls, HostBreak and HosterPK for people in Pakistan
+
 ## Notes
 
 - Prices and stock change often. Always check the store's page before buying.
